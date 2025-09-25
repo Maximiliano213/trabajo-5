@@ -1,0 +1,215 @@
+
+
+/* ===== Reset / base ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  color: #222;
+  background-color: #fafafa;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ===== Contenedor general / main ===== */
+main {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* ===== Encabezado ===== */
+/* color de fondo y centrado del header */
+header {
+  background-color: #f39c12; /* naranja */
+  color: rgb(248, 248, 248);
+  text-align: center;
+  padding: 1.8rem 1rem;
+}
+
+/* logo dentro del header */
+.logo {
+  width: 80px;
+  height: auto;
+  display: block;
+  margin: 0 auto 0.6rem;
+}
+
+/* títulos en header */
+header h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0.25rem;
+}
+
+/* subtítulo/descripción */
+header p {
+  opacity: 0.95;
+  margin-top: 0.2rem;
+}
+
+/* ===== Barra de navegación ===== */
+nav {
+  background-color: #333;
+  box-shadow: 0 2px 0 rgba(0,0,0,0.06);
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 1.25rem;
+  list-style: none;
+  padding: 0.6rem 1rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.25rem 0.5rem;
+  transition: color .18s ease, background .18s ease, transform .06s;
+}
+
+/* estados del enlace */
+nav a:visited {
+  color: #e9e9e9;
+}
+
+nav a:hover {
+  color: #f39c12;
+}
+
+nav a:active {
+  transform: translateY(1px);
+}
+
+/* ===== Imagen principal de la receta ===== */
+/* Regla pensada para la img que tenés en milanesas.html
+   No hace falta agregar clase si ya usás la etiqueta <img> dentro de <main>. */
+main img {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  display: block;
+  margin: 1rem auto;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* ===== Secciones (Ingredientes / Preparación) ===== */
+section {
+  margin: 1rem 0 1.6rem;
+  padding: 0.6rem;
+  background: white;
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.04);
+}
+
+section h2 {
+  font-size: 1.25rem;
+  margin-bottom: 0.6rem;
+  color: #333;
+}
+
+/* Listas ordenadas y no ordenadas */
+ul, ol {
+  margin-left: 1.15rem;
+  margin-bottom: 0.5rem;
+  padding-left: 0.6rem;
+  line-height: 1.5;
+}
+
+/* ===== Botón volver (enlace con estilo de botón) ===== */
+/* clase: .btn-volver (la que usaste en HTML) */
+.btn-volver {
+  display: inline-block;
+  background-color: #e67e22;
+  color: #fff;
+  padding: 0.6rem 1rem;
+  text-decoration: none;
+  border-radius: 8px;
+  border: 2px solid rgba(0,0,0,0.04);
+  font-weight: 700;
+  transition: background .15s ease, transform .08s ease, box-shadow .12s;
+  margin: 0.5rem 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+}
+
+.btn-volver:hover {
+  background-color: #d35400;
+  transform: translateY(-3px);
+}
+
+.btn-volver:active {
+  transform: translateY(-1px);
+}
+
+/* ===== Formulario (contacto) ===== */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  width: 100%;
+  max-width: 440px;
+  margin: 0.6rem auto 1.2rem;
+}
+
+form label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+form input[type="text"],
+form input[type="email"],
+form textarea {
+  padding: 0.6rem;
+  border-radius: 6px;
+  border: 1px solid rgba(0,0,0,0.12);
+  background: #fff;
+  font-size: 0.95rem;
+  outline: none;
+  transition: box-shadow .12s ease, border-color .12s ease;
+}
+
+form input:focus,
+form textarea:focus {
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+  border-color: #f39c12;
+}
+
+/* estilo del botón del formulario */
+form button {
+  padding: 0.65rem;
+  background: #27ae60;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background .12s ease, transform .06s;
+}
+
+form button:hover {
+  background: #2ecc71;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #333;
+  color: white;
+  margin-top: 2rem;
+}
+
+/* ===== Utilities / responsive ===== */
+@media (max-width: 700px) {
+  header h1 { font-size: 1.4rem; }
+  nav ul { gap: 0.6rem; padding: 0.5rem; }
+  main { margin: 1rem auto; }
+}
